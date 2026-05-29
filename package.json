@@ -1,0 +1,16 @@
+{
+  "name": "j-tech",
+  "version": "1.0.0",
+  "description": "J-Tech — spletna stran in sistem za naročanje tehnične pomoči (Kras in okolica).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["tehnicna-pomoc", "kras", "express"],
+  "author": "Jan (J-Tech)",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
